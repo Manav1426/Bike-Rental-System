@@ -1,0 +1,81 @@
+﻿@model BikeRentalSystem.Models.Bike
+
+@{
+    ViewData["Title"] = "Bike Details";
+}
+
+<div class="container mt-5">
+
+    ```
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">🚲 Bike Details</h4>
+        </div>
+
+        <div class="card-body">
+
+            <dl class="row">
+
+                <dt class="col-sm-3 fw-bold">
+                    Bike Name
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.BikeName)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">
+                    Brand
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.Brand)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">
+                    Price Per Hour
+                </dt>
+                <dd class="col-sm-9 text-success fw-bold">
+                    ₹@Html.DisplayFor(model => model.PricePerHour)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">
+                    Availability
+                </dt>
+                <dd class="col-sm-9">
+
+                    @if (Model.IsAvailable)
+                    {
+                        <span class="badge bg-success">Available</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Not Available</span>
+                    }
+
+                </dd>
+
+            </dl>
+
+            <hr />
+
+            <div>
+
+                <a asp-action="Edit"
+                   asp-route-id="@Model?.BikeId"
+                   class="btn btn-primary">
+                    ✏ Edit
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-secondary ms-2">
+                    ← Back to List
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+    ```
+
+</div>

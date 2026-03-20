@@ -1,0 +1,82 @@
+﻿@model BikeRentalSystem.Models.Bike
+
+@{
+    ViewData["Title"] = "Delete Bike";
+}
+
+<div class="container mt-5">
+
+    <div class="card shadow border-danger">
+
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">⚠ Delete Bike</h4>
+        </div>
+
+        <div class="card-body">
+
+            <h5 class="text-danger mb-4">
+                Are you sure you want to delete this bike?
+            </h5>
+
+            <dl class="row">
+
+                <dt class="col-sm-3 fw-bold">
+                    Bike Name
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.BikeName)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">
+                    Brand
+                </dt>
+                <dd class="col-sm-9">
+                    @Html.DisplayFor(model => model.Brand)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">
+                    Price Per Hour
+                </dt>
+                <dd class="col-sm-9 text-success fw-bold">
+                    ₹@Html.DisplayFor(model => model.PricePerHour)
+                </dd>
+
+                <dt class="col-sm-3 fw-bold">
+                    Availability
+                </dt>
+                <dd class="col-sm-9">
+
+                    @if (Model.IsAvailable)
+                    {
+                        <span class="badge bg-success">Available</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Not Available</span>
+                    }
+
+                </dd>
+
+            </dl>
+
+            <hr />
+
+            <form asp-action="Delete">
+
+                <input type="hidden" asp-for="BikeId" />
+
+                <button type="submit" class="btn btn-danger">
+                    🗑 Delete Bike
+                </button>
+
+                <a asp-action="Index" class="btn btn-secondary ms-2">
+                    ← Back to List
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

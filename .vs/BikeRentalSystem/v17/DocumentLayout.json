@@ -1,0 +1,522 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\rentals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\rentals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\bikes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\bikes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\bikes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\bikes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\models\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\models\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\rentals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\rentals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\controllers\\rentalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\controllers\\rentalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\bikes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\bikes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\bikes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\bikes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\bikes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\bikes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\rentals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\rentals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\rentals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\rentals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\views\\rentals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\views\\rentals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\migrations\\20260309110216_adduserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\migrations\\20260309110216_adduserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\controllers\\bikescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\controllers\\bikescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\migrations\\20260307095608_updaterental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\migrations\\20260307095608_updaterental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\migrations\\20260307093328_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\migrations\\20260307093328_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|c:\\users\\admin\\source\\repos\\bikerentalsystem\\bikerentalsystem\\migrations\\20260309115400_addreturnstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C76EF45-E565-413F-964C-2BDDEF93ED97}|BikeRentalSystem\\BikeRentalSystem.csproj|solutionrelative:bikerentalsystem\\migrations\\20260309115400_addreturnstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Models\\Rental.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Models\\Rental.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Models\\Rental.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Models\\Rental.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:12:54.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Models\\User.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:12:36.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bike.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Models\\Bike.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Models\\Bike.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Models\\Bike.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Models\\Bike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:12:16.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Program.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:16:00.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwCMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T11:29:18.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T10:29:31.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Create.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Bikes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Create.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Bikes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T12:33:44.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Index.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Bikes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Index.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Bikes\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAHsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T12:25:07.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Create.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Rentals\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Create.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Rentals\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T10:05:38.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:13:52.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\appsettings.json",
+              "RelativeToolTip": "BikeRentalSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-07T09:13:59.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:28:21.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T10:52:16.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T10:40:48.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RentalsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\RentalsController.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Controllers\\RentalsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\RentalsController.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Controllers\\RentalsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:55:11.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T10:42:27.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Bikes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Delete.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Bikes\\Delete.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T15:28:07.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Index.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Rentals\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Index.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Rentals\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T10:27:37.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "BikeRentalSystem\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAUwJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-12T15:42:25.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T10:54:47.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Bikes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Edit.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Bikes\\Edit.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T15:29:06.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Details.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Bikes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Bikes\\Details.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Bikes\\Details.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAuwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T15:28:37.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Rentals\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Edit.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Rentals\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T10:47:33.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Details.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Rentals\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Details.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Rentals\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T10:47:17.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Views\\Rentals\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Views\\Rentals\\Delete.cshtml",
+              "RelativeToolTip": "BikeRentalSystem\\Views\\Rentals\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T10:48:04.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260309115400_AddReturnStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260309115400_AddReturnStatus.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Migrations\\20260309115400_AddReturnStatus.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260309115400_AddReturnStatus.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Migrations\\20260309115400_AddReturnStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:54:00.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260309110216_AddUserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260309110216_AddUserRole.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Migrations\\20260309110216_AddUserRole.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260309110216_AddUserRole.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Migrations\\20260309110216_AddUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:02:17.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260307095608_UpdateRental.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260307095608_UpdateRental.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Migrations\\20260307095608_UpdateRental.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260307095608_UpdateRental.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Migrations\\20260307095608_UpdateRental.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:56:09.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BikesController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\BikesController.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Controllers\\BikesController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Controllers\\BikesController.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Controllers\\BikesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowKQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:37:38.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260307093328_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260307093328_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BikeRentalSystem\\Migrations\\20260307093328_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\BikeRentalSystem\\BikeRentalSystem\\Migrations\\20260307093328_InitialCreate.cs",
+              "RelativeToolTip": "BikeRentalSystem\\Migrations\\20260307093328_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:33:29.047Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

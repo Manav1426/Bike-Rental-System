@@ -1,0 +1,66 @@
+﻿@model Rental
+
+@{
+    ViewData["Title"] = "Rent Bike";
+}
+
+<div class="container mt-5 d-flex justify-content-center">
+
+    ```
+    <div class="card shadow" style="width:420px;">
+
+        <div class="card-header bg-success text-white text-center">
+            <h4 class="mb-0">🚲 Rent Bike</h4>
+        </div>
+
+        <div class="card-body">
+
+            <form asp-action="Create">
+
+                <input type="hidden" asp-for="BikeId" />
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">
+                        Number of Hours
+                    </label>
+
+                    <div class="input-group">
+                        <span class="input-group-text">⏱</span>
+
+                        <input asp-for="Hours"
+                               class="form-control"
+                               placeholder="Enter hours" />
+                    </div>
+                </div>
+
+                <div class="d-grid mt-4">
+
+                    <button type="submit"
+                            class="btn btn-success">
+                        🚴 Rent Bike
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="card-footer text-center">
+
+            <a asp-action="Index" class="btn btn-secondary btn-sm">
+                ← Back to List
+            </a>
+
+        </div>
+
+    </div>
+    ```
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

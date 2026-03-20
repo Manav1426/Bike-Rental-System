@@ -1,0 +1,126 @@
+﻿@model IEnumerable<BikeRentalSystem.Models.Bike>
+@using Microsoft.AspNetCore.Http;
+
+@{
+    ViewData["Title"] = "Bikes";
+}
+
+<div class="container mt-4">
+
+    
+    <div class="card shadow">
+
+        <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">🚲 Available Bikes</h4>
+
+            @if (Context.Session.GetString("Role") == "Admin")
+            {
+                <a asp-action="Create" class="btn btn-success">
+                    ➕ Add New Bike
+                </a>
+            }
+        </div>
+
+        <div class="card-body">
+
+            <table class="table table-hover table-bordered align-middle text-center">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Bike Name</th>
+                        <th>Brand</th>
+                        <th>Price / Hour</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+
+                            <td class="fw-bold text-primary">
+                                @item.BikeName
+                            </td>
+
+                            <td>
+                                @item.Brand
+                            </td>
+
+                            <td class="text-success fw-bold">
+                                ₹@item.PricePerHour
+                            </td>
+
+                            <td>
+                                @if (item.IsAvailable)
+                                {
+                                    <span class="badge bg-success">
+                                        Available
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">
+                                        Not Available
+                                    </span>
+                                }
+                            </td>
+
+                            <td>
+
+                                @if (Context.Session.GetString("Role") == "Admin")
+                                {
+                                    <a asp-action="Edit"
+                                       asp-route-id="@item.BikeId"
+                                       class="btn btn-primary btn-sm">
+                                        ✏ Edit
+                                    </a>
+
+                                    <a asp-action="Details"
+                                       asp-route-id="@item.BikeId"
+                                       class="btn btn-info btn-sm">
+                                        ℹ Details
+                                    </a>
+
+                                    <a asp-action="Delete"
+                                       asp-route-id="@item.BikeId"
+                                       class="btn btn-danger btn-sm">
+                                        🗑 Delete
+                                    </a>
+                                }
+                                else
+                                {
+                                    if (item.IsAvailable)
+                                    {
+                                        <a asp-controller="Rentals"
+                                           asp-action="Create"
+                                           asp-route-bikeId="@item.BikeId"
+                                           class="btn btn-success btn-sm">
+                                            🚴 Rent Bike
+                                        </a>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">
+                                            Not Available
+                                        </span>
+                                    }
+                                }
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+    
+
+</div>
